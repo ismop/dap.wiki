@@ -1,1 +1,1 @@
-* [ISMOP continuous deployment](continous_deployment_ismop)
+* [Setting up an environment for ISMOP](ismop-deployment)
