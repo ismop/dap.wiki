@@ -88,3 +88,18 @@ Now create the DB and run your migrations (substituting environment name as need
 rake db:create RAILS_ENV=development_ismop
 rake db:migrate RAILS_ENV=development_ismop
 ```
+
+### Importing production data
+
+You can import production dumps into your local database with pg_dump and pg_restore. To dump current DAP data (on production), type:
+
+```
+pg_dump -Fc dap_production > myfile.dump
+```
+
+Then, if you want to import the data locally, recreate your local DB and use `pg_restore`:
+
+```
+rake db:drop db:create
+pg_restore -d dap_development --role=<your_local_username> myfile.dump &> pg_restore.out 
+```
