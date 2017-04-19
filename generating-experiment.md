@@ -1,6 +1,6 @@
 To create experiment and generates water wave for it use following command in rails console:
 
-``` ruby
+```ruby
 require 'experiment_generator'
 
 gen = ExperimentGenerator.new(
@@ -17,7 +17,7 @@ gen.call
 
 If you just want to see what water wave will be generated turn on generator debug mode on:
 
-```
+```ruby
 gen.debug = true
 gen.call
 ```
