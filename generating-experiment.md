@@ -21,3 +21,22 @@ If you just want to see what water wave will be generated turn on generator debu
 gen.debug = true
 gen.call
 ```
+
+## Experiment 10
+
+```ruby
+gen = ExperimentGenerator.new(
+        name: 'Eksperyment 10', 
+        from: Time.new(2017, 5, 11, 9, 0), 
+        to: Time.new(2017, 5, 28, 9, 0), 
+        steps: [
+          WaveFunction.new(from: 0.0, to: 4.0, interval: 84.hours), 
+          WaveFunction.new(from: 4.0, to: 4.0, interval: 24.hours), 
+          WaveFunction.new(from: 4.0, to: 2.0, interval: 48.hours), 
+          WaveFunction.new(from: 2.0, to: 2.0, interval: 12.hours), 
+          WaveFunction.new(from: 2.0, to: 4.0, interval: 48.hours), 
+          WaveFunction.new(from: 4.0, to: 4.0, interval: 72.hours), 
+          WaveFunction.new(from: 4.0, to: 0.0, interval: 120.hours)
+        ]
+      )
+```
