@@ -41,6 +41,19 @@ gen = ExperimentGenerator.new(
       )
 ```
 
+## Experiment 11
+
+```ruby
+gen = ExperimentGenerator.new(
+        name: 'Eksperyment 11', 
+        from: Time.new(2017, 6, 22, 0, 0), 
+        to: Time.new(2017, 6, 23, 0, 0), 
+        steps: [
+          WaveFunction.new(from: 0.0, to: 0.0, interval: 24.hours)
+        ]
+      )
+```
+
 ## Experiment 12
 
 ```ruby
